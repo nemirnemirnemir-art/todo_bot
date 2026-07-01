@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env.local
+notes.db
+rep*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
